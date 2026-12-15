@@ -21,6 +21,10 @@ Sitio estático del tablero **Altas y bajas de plazas por proyecto**, publicado 
 
 Todo el sitio es HTML, CSS y JavaScript sin dependencias externas ni CDN: funciona en GitHub Pages y también abriendo `index.html` localmente.
 
+## Apariencia
+
+La interfaz se inspira en la estética **Cleancore** ([Aesthetics Wiki](https://aesthetics.fandom.com/wiki/Cleancore)): superficies blancas y luminosas, azul pálido, aqua y menta, burbujas, agua, líneas finas y mucho aire. El objetivo es que el tablero se sienta limpio, fresco y ordenado sin perder legibilidad ni la jerarquía de los datos. La paleta y los motivos decorativos están definidos en `assets/css/styles.css`; las burbujas y la ola del encabezado viven en `index.html`.
+
 ## Estructura
 
 ```
